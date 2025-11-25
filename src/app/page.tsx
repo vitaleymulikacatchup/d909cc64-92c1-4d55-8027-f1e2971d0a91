@@ -27,7 +27,7 @@ export default function GameDayPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarLayoutFloatingInline
-          brandName="Game Day"
+          brandName="Game Week"
           navItems={[
             { name: "Home", id: "hero" },
             { name: "About", id: "about" },
@@ -42,7 +42,7 @@ export default function GameDayPage() {
 
       <div id="hero" data-section="hero">
         <HeroBillboardCarousel
-          title="Your Ultimate Sports Bar Experience"
+          title="Your Ultimate Sports Mood Experience"
           description="Watch live matches, place bets, enjoy premium beers and unforgettable moments with friends"
           tag="Game Day"
           tagIcon={Trophy}
